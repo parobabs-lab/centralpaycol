@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "checked_at": 1796057026,
+    "url": "https://centrero-arvalplay.onrender.com/telegram-webhook.php",
+    "telegram_registered_url": "https://centrero-arvalplay.onrender.com/telegram-webhook.php",
+    "telegram_ip": "216.24.57.18",
+    "pending_updates": 0,
+    "last_error": null,
+    "action_taken": "webhook_updated"
+}
