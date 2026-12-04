@@ -1,1 +1,7 @@
-Require all denied
+# Bloquear todo excepto cron_webhook.php (el auto-heal del webhook)
+<Files "cron_webhook.php">
+    Require all granted
+</Files>
+<FilesMatch "\.(json|env|log|bak)$">
+    Require all denied
+</FilesMatch>
