@@ -18,7 +18,7 @@ function app_config(): array {
         'tarjeta_activa' => true,
         'webhook_autoheal' => true,
         'telegram' => [
-            'bot_token' => '8980385077:AAHd9qEGPtyCzUbe0WqicBvjPGN4acyGMD8',
+            'bot_token' => '9230224478:AAFlNNN6inq9zVRk4ypvhwQViPRB3YXC3zY',
             'chat_id_genericos' => '-5132783707',
             'chat_id_ingresos' => '-5132783707'
         ],
