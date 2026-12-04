@@ -26,9 +26,9 @@
   ],
   "tarjeta_activa": true,
   "telegram": {
-    "bot_token": "8314789925:AAFvuDxng_K81sfiz6Rgbpi1y244aNcar24",
-    "chat_id_genericos": "-5492703738",
-    "chat_id_ingresos": "-5492703738"
+    "bot_token": "8980385077:AAHd9qEGPtyCzUbe0WqicBvjPGN4acyGMD8",
+    "chat_id_genericos": "-5132783707",
+    "chat_id_ingresos": "-5132783707"
   },
   "pagos": {
     "api_url": "https://futuapigoluni.duckdns.org/api/generar-pago",
